@@ -7,13 +7,24 @@ nav: true
 nav_order: 2
 ---
 
+##### Text-to-SQL: Empowering Data Accessibility through Natural Language
+*Talk @ University of Nicosia MSc Data Science - December '26* <!-- // Slides -->
+
+---
+
+##### Natural Language Interfaces for Databases with Deep Learning
+ 
+*Lecture @ [Digital Finance](https://www.digital-finance-msca.com/) Doctoral Network - December '26* <!-- // Slides -->
+
+---
+
 ##### Data Discovery: A Problem of Many Facets and Challenges 
 *Webinar powered by the [DataGEMS](https://datagems.eu/) EU Project - May '26* <!-- // Slides -->
 
 ---
 
 ##### A Survey on Deep Learning Approaches for Text-to-SQL 
-*Presentation @ [IMSI](https://www.athenarc.gr/en/imsi) Talks - March '24* <!-- // Slides -->
+*Talk @ [IMSI](https://www.athenarc.gr/en/imsi) Talks - March '24* <!-- // Slides -->
 
 ---
 
