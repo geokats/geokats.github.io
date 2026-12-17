@@ -1,23 +1,29 @@
-"Koutrika":
+# Keys are author last names in lowercase without accents: al-folio v1.x matches
+# them against the lowercased, accent-stripped last name from the .bib file.
+"koutrika":
   - firstname: ["Georgia", "G."]
-    url: http://web.imsi.athenarc.gr/~georgia/
+    url: https://web.imsi.athenarc.gr/~georgia/
 
-"Xydas":
+"xydas":
   - firstname: ["Mike", "M."]
-    url: https://darelab.imsi.athenarc.gr/people/xydas
+    url: https://darelab.athenarc.gr/people/xydas/
 
-"Mitsopoulou":
+"mitsopoulou":
   - firstname: ["Anna", "A."]
     url: https://darelab.athenarc.gr/people/mitsopoulou/
 
-"Mandamadiotis":
+"mandamadiotis":
   - firstname: ["Antonis", "A."]
     url: https://darelab.athenarc.gr/people/antonismand/
 
-"Eleftherakis":
+"eleftherakis":
   - firstname: ["Stavroula", "S."]
     url: https://darelab.athenarc.gr/people/selefth/
 
-"Tsapelas":
-  - firstname: ["Chris", "Christos", "c."]
-    url: https://darelab.imsi.athenarc.gr/people/ctsap
+"tsapelas":
+  - firstname: ["Chris", "Christos", "C."]
+    url: https://darelab.athenarc.gr/people/ctsap/
+
+"mirylenka":
+  - firstname: ["Katsiaryna", "Katya", "K."]
+    url: http://k.mirylenka.com/

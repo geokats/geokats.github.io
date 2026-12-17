@@ -18,6 +18,7 @@ nav_order: 3
 
             {% include figure.liquid
             path="assets/img/nlidbs-book.webp"
+            alt="Cover of the book Natural Language Interfaces for Databases with Deep Learning"
             class="img-fluid z-depth-1 rounded" -%}
             
             <div class="address">More on <a href="https://link.springer.com/book/10.1007/978-3-032-06905-4">Springer.com</a></div>
