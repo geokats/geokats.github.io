@@ -9,12 +9,19 @@ subtitle: >
 profile:
   align: right
   image: prof_pic.jpg
-  address:
+  image_circular: false # crops the image to make it circular
+  more_info:
 
-news: true  # includes a list of news items
-latest_posts: false  # includes a list of the newest posts
 selected_papers: true # includes a list of papers marked as "selected={true}"
-social: false  # includes social icons at the bottom of the page
+social: false # includes social icons at the bottom of the page
+
+announcements:
+  enabled: true # includes a list of news items
+  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
+  limit: 5 # leave blank to include all the news in the `_news` folder
+
+latest_posts:
+  enabled: false # includes a list of the newest posts
 ---
 
 I am a PhD Student at Université Grenoble Alpes (UGA) in co-supervision by UGA and Athena Research Center (ARC), under the supervision of Dr. Georgia Koutrika and Dr. Sihem Amer-Yahia. I have also worked as an intern at <a href="https://research.ibm.com/labs/zurich">IBM Research Europe</a>. My work focuses on using Artificial Intelligence and Natural Language Processing techniques to make data open and accessible to users without technical knowledge.

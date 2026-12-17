@@ -1,0 +1,6 @@
+// Site-specific style overrides, loaded last from assets/css/main.scss.
+
+// Keep news dates on a single line instead of wrapping on narrow screens.
+.news th {
+  white-space: nowrap;
+}

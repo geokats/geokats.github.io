@@ -16,8 +16,8 @@ nav_order: 3
     <article>
         <div class="profile float-right">
 
-            {% include figure.html
-            path="/assets/img/nlidbs-book.webp"
+            {% include figure.liquid
+            path="assets/img/nlidbs-book.webp"
             class="img-fluid z-depth-1 rounded" -%}
             
             <div class="address">More on <a href="https://link.springer.com/book/10.1007/978-3-032-06905-4">Springer.com</a></div>
